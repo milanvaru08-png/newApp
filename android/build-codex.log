@@ -1,0 +1,87 @@
+
+C:\a\android>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\a\android>set DIRNAME=C:\a\android\ 
+
+C:\a\android>if "C:\a\android\" == "" set DIRNAME=. 
+
+C:\a\android>set APP_BASE_NAME=gradlew 
+
+C:\a\android>set APP_HOME=C:\a\android\ 
+
+C:\a\android>for %i in ("C:\a\android\") do set APP_HOME=%~fi 
+
+C:\a\android>set APP_HOME=C:\a\android\ 
+
+C:\a\android>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\a\android>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\a\android>set JAVA_HOME=C:\Users\BAPS\jdk-17.0.0.1 
+
+C:\a\android>set JAVA_EXE=C:\Users\BAPS\jdk-17.0.0.1/bin/java.exe 
+
+C:\a\android>if exist "C:\Users\BAPS\jdk-17.0.0.1/bin/java.exe" goto execute 
+
+C:\a\android>"C:\Users\BAPS\jdk-17.0.0.1/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -jar "C:\a\android\\gradle\wrapper\gradle-wrapper.jar" clean :app:assembleDebug 
+Starting a Gradle Daemon, 3 busy and 1 stopped Daemons could not be reused, use --status for details
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+> Task :app:externalNativeBuildCleanDebug
+Clean react_codegen_RNVectorIconsSpec-armeabi-v7a, react_codegen_safeareacontext-armeabi-v7a, react_codegen_rngesturehandler_codegen-armeabi-v7a, react_codegen_rnscreens-armeabi-v7a, appmodules-armeabi-v7a, react_codegen_AsyncStorageSpec-armeabi-v7a
+C/C++: -- GLOB mismatch!
+Clean react_codegen_RNVectorIconsSpec-arm64-v8a, react_codegen_safeareacontext-arm64-v8a, react_codegen_rngesturehandler_codegen-arm64-v8a, react_codegen_rnscreens-arm64-v8a, appmodules-arm64-v8a, react_codegen_AsyncStorageSpec-arm64-v8a
+C/C++: -- GLOB mismatch!
+Clean react_codegen_RNVectorIconsSpec-x86, react_codegen_safeareacontext-x86, react_codegen_rngesturehandler_codegen-x86, react_codegen_rnscreens-x86, appmodules-x86, react_codegen_AsyncStorageSpec-x86
+C/C++: -- GLOB mismatch!
+C/C++: CMake Error:
+C/C++:   Running
+C/C++:    'C:\Users\BAPS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe' '-C' 'C:/a/android/app/.cxx/Debug/6x5h2a1z/x86' '-t' 'restat' 'build.ninja'
+C/C++:   failed with:
+C/C++:    ninja: error: failed recompaction: Permission denied
+C/C++: CMake Generate step failed.  Build files cannot be regenerated correctly.
+C/C++: ninja: error: rebuilding 'build.ninja': subcommand failed
+
+> Task :app:externalNativeBuildCleanDebug FAILED
+
+[Incubating] Problems report is available at: file:///C:/a/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+11 actionable tasks: 1 executed, 10 up-to-date
+
+C:\a\android>if 1 EQU 0 goto mainEnd 
+
+C:\a\android>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+C:\a\android>rem the _cmd.exe /c_ return code! 
+
+C:\a\android>set EXIT_CODE=1 
+
+C:\a\android>if 1 EQU 0 set EXIT_CODE=1 
+
+C:\a\android>if not "" == "" exit 1 
+
+C:\a\android>exit /b 1 

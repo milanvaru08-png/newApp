@@ -1,0 +1,43 @@
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:externalNativeBuildCleanDebug'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `C:\a\android\app\.cxx\Debug\6x5h2a1z\x86'
+  [0/2] Re-checking globbed directories...
+  [1/2] Re-running CMake...
+  -- Configuring done
+  -- Generating done
+  FAILED: build.ninja 
+  C:\Users\BAPS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe --regenerate-during-build -SC:\a\node_modules\react-native\ReactAndroid\cmake-utils\default-app-setup -BC:\a\android\app\.cxx\Debug\6x5h2a1z\x86
+  
+  C++ build system [clean] failed while executing:
+      @echo off
+      "C:\\Users\\BAPS\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "C:\\a\\android\\app\\.cxx\\Debug\\6x5h2a1z\\x86" ^
+        clean
+    from C:\a\android\app
+  -- GLOB mismatch!
+  CMake Error:
+    Running
+  
+     'C:\Users\BAPS\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe' '-C' 'C:/a/android/app/.cxx/Debug/6x5h2a1z/x86' '-t' 'restat' 'build.ninja'
+  
+    failed with:
+  
+     ninja: error: failed recompaction: Permission denied
+  
+  
+  
+  CMake Generate step failed.  Build files cannot be regenerated correctly.
+  ninja: error: rebuilding 'build.ninja': subcommand failed
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5m 35s
